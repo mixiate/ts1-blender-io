@@ -144,7 +144,7 @@ def find_or_import_skeleton(
     return armature_object
 
 
-def import_suit(
+def import_suit(  # noqa: PLR0917
     context: bpy.types.Context,
     logger: logging.Logger,
     bcf_directory: pathlib.Path,
