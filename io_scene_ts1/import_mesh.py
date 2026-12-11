@@ -96,7 +96,7 @@ def import_mesh(
     for face in sims_mesh.faces:
         try:
             b_mesh.faces.new((b_mesh.verts[face[2]], b_mesh.verts[face[1]], b_mesh.verts[face[0]]))
-        except ValueError as _:  # noqa: PERF203
+        except ValueError as _:
             invalid_face_count += 1
 
     if invalid_face_count > 0:

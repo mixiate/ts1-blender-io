@@ -61,7 +61,7 @@ def import_animations(file_paths: list[pathlib.Path], context: bpy.types.Context
 
             import_animation.import_animation(context, logger, active_object, skill, animation_data)
 
-        except FileReadError as _:  # noqa: PERF203
+        except FileReadError as _:
             logger.info("Could not import %s.", file_path)
 
 
@@ -84,7 +84,7 @@ def import_files(
             skeleton = skel.read_file(file_path)
             context.view_layer.objects.active = import_skeleton.import_skeleton(context, skeleton)
 
-        except FileReadError as _:  # noqa: PERF203
+        except FileReadError as _:
             logger.info(f"Could not import {file_path}")  # noqa: G004
 
     active_object = context.view_layer.objects.active
