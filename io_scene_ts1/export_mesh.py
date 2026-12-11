@@ -92,7 +92,7 @@ def export_mesh(obj: bpy.types.Object, *, apply_modifiers: bool) -> bmf.Mesh:
                 vertex_normal = normal_bone_matrix @ vertex[1]
                 vertex_group_vertices.append(bmf.Vertex(vertex_position.xzy, vertex_normal.xzy))
 
-                vertex_uvs = (vertex[2][0], -vertex[2][1])
+                vertex_uvs = (vertex[2][0], 1.0 - vertex[2][1])
                 vertex_group_uvs.append(vertex_uvs)
 
                 vertex_index_map.append(vertex_index)
