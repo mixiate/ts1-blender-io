@@ -5,6 +5,7 @@ select = ["ALL"]
 ignore = [
     "C901",
     "COM812",
+    "CPY001",
     "D203",
     "D213",
     "PLR0912",
